@@ -1,0 +1,16 @@
+{
+  "banner_motd": "Authorized access only - Task 15",
+  "vlans": [
+    { "id": 10, "name": "Sales" },
+    { "id": 20, "name": "Engineering" },
+    { "id": 30, "name": "Guest" }
+  ],
+  "access_ports": [
+    {
+      "interface": "FastEthernet0/2",
+      "description": "User-port",
+      "mode": "access",
+      "vlan": 10
+    }
+  ]
+}
